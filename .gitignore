@@ -1,0 +1,12 @@
+.gradle/
+build/
+versions/*/build/
+versions/*/.gradle/
+OpponentArmorIndicator-1.0.2.jar
+/assets/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+run/

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Displays opponent armor durability and tracked golden apples overhead, plus a customizable last-hit comparison HUD with alignment grid.",
+  "authors": ["wellymode"],
+  "license": "MIT",
+  "icon": "assets/${mod_id}/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.armordurabilityshow.ArmorDurabilityShowClient"
+    ]
+  },
+  "mixins": [
+    "armordurabilityshow.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "${mc_dep}",
+    "java": ">=${java_version}",
+    "fabric-api": "*"
+  }
+}
