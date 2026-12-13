@@ -104,12 +104,6 @@ public final class OpponentTracker {
                 continue;
             }
 
-            if (player.isInvisible() || player.isInvisibleTo(local) || !local.hasLineOfSight(player)) {
-                data.wasHoldingGapple = false;
-                data.wasEatingGapple = false;
-                continue;
-            }
-
             int handGapples = countHeldGapples(player, cfg.countEnchantedGapples);
             boolean holdingNow = handGapples > 0;
             boolean eatingNow = isEatingGapple(player, cfg.countEnchantedGapples);
@@ -166,12 +160,6 @@ public final class OpponentTracker {
 
     public static boolean isValidTarget(LocalPlayer local, AbstractClientPlayer player, float maxRange) {
         if (player == local || !player.isAlive() || player.isSpectator()) {
-            return false;
-        }
-        if (player.isInvisible() || player.isInvisibleTo(local)) {
-            return false;
-        }
-        if (!local.hasLineOfSight(player)) {
             return false;
         }
         return local.distanceToSqr(player) <= (double) maxRange * (double) maxRange;

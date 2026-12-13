@@ -98,7 +98,7 @@ public final class ModConfig {
         }
         hudScale = clamp(hudScale, 0.5f, 2.5f);
         overheadScale = clamp(overheadScale, 0.5f, 2.0f);
-        overheadYOffset = clamp(overheadYOffset, 0.1f, 1.5f);
+        overheadYOffset = clamp(overheadYOffset, -0.5f, 2.0f);
         maxRange = clamp(maxRange, 4.0f, 64.0f);
         if (combatTimeoutSeconds < 3 || combatTimeoutSeconds > 120) {
             combatTimeoutSeconds = 15;

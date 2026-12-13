@@ -52,7 +52,7 @@ public abstract class PlayerOverheadMixin extends LivingEntityRenderer<AbstractC
         float y = (state.nameTag != null ? -12.0f : 0.0f);
 
         poseStack.pushPose();
-        double extraY = 0.5 + (cfg.overheadYOffset - 0.55) * 0.5;
+        double extraY = cfg.overheadYOffset;
         poseStack.translate(attach.x, attach.y + extraY, attach.z);
         poseStack.mulPose(this.entityRenderDispatcher.cameraOrientation());
         float s = 0.025f * cfg.overheadScale;
@@ -95,7 +95,7 @@ public abstract class PlayerOverheadMixin {
                 + (state.nameTag != null ? -12.0f : 0.0f);
 
         poseStack.pushPose();
-        double extraY = 0.5 + (cfg.overheadYOffset - 0.55) * 0.5;
+        double extraY = cfg.overheadYOffset;
         poseStack.translate(attach.x, attach.y + extraY, attach.z);
         poseStack.mulPose(cameraState.orientation);
         float s = 0.025f * cfg.overheadScale;
@@ -138,7 +138,7 @@ public abstract class PlayerOverheadMixin {
                 + (state.nameTag != null ? -12.0f : 0.0f);
 
         poseStack.pushPose();
-        double extraY = 0.5 + (cfg.overheadYOffset - 0.55) * 0.5;
+        double extraY = cfg.overheadYOffset;
         poseStack.translate(attach.x, attach.y + extraY, attach.z);
         //? if <26.3 {
         /*poseStack.mulPose(cameraState.orientation);

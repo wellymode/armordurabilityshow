@@ -23,6 +23,7 @@
   "armordurabilityshow.opt.hud_bg": "HUD BG: %s",
   "armordurabilityshow.opt.hud_scale": "HUD Scale: %s",
   "armordurabilityshow.opt.overhead_scale": "Head Scale: %s",
+  "armordurabilityshow.opt.overhead_y": "Head Height: %s",
   "armordurabilityshow.on": "ON",
   "armordurabilityshow.off": "OFF",
   "armordurabilityshow.hint.drag": "Drag HUD elements to move | Red lines = screen center"

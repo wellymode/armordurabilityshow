@@ -23,6 +23,7 @@
   "armordurabilityshow.opt.hud_bg": "Фон HUD: %s",
   "armordurabilityshow.opt.hud_scale": "Масштаб HUD: %s",
   "armordurabilityshow.opt.overhead_scale": "Масштаб над: %s",
+  "armordurabilityshow.opt.overhead_y": "Высота над: %s",
   "armordurabilityshow.on": "ВКЛ",
   "armordurabilityshow.off": "ВЫКЛ",
   "armordurabilityshow.hint.drag": "Перетаскивайте элементы по сетке | Красные линии = центр экрана"

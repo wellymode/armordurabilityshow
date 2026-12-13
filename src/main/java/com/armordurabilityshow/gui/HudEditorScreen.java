@@ -140,6 +140,18 @@ public class HudEditorScreen extends Screen {
         panelButtons.add(addPanelBtn(panelX + PANEL_WIDTH - 24, y, 24, 20,
                 () -> Component.literal("+"),
                 () -> cfg.overheadScale = Math.min(2.0f, Math.round((cfg.overheadScale + 0.05f) * 100f) / 100f)));
+        y += 22;
+
+        panelButtons.add(addPanelBtn(panelX, y, 24, 20,
+                () -> Component.literal("-"),
+                () -> cfg.overheadYOffset = Math.max(-0.5f, Math.round((cfg.overheadYOffset - 0.05f) * 100f) / 100f)));
+        panelButtons.add(addPanelBtn(panelX + 26, y, PANEL_WIDTH - 52, 20,
+                () -> Component.translatable("armordurabilityshow.opt.overhead_y",
+                        String.format(Locale.ROOT, "%.2f", cfg.overheadYOffset)),
+                () -> cfg.overheadYOffset = 0.55f));
+        panelButtons.add(addPanelBtn(panelX + PANEL_WIDTH - 24, y, 24, 20,
+                () -> Component.literal("+"),
+                () -> cfg.overheadYOffset = Math.min(2.0f, Math.round((cfg.overheadYOffset + 0.05f) * 100f) / 100f)));
         y += 24;
 
         panelButtons.add(addPanelBtn(panelX, y, halfW, 20,
